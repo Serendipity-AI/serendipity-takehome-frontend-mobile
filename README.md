@@ -1,20 +1,20 @@
-# 👋 Welcome
+# Serendipity AI Frontend Case Study
 
 Congratulations on passing the first stage of our interview process — and welcome to the frontend case study!
 
-At Serendipity, a significant part of our work involves supporting the [Strategic Intelligence (SI) platform](https://intelligence.weforum.org/) developed for the World Economic Forum. This tool helps users explore and understand a vast array of global topics — from “3D Printing” to “Nature & Biodiversity” to the “United Kingdom” — and how these topics are interconnected.
+At Serendipity AI, a significant part of our work involves supporting the [Strategic Intelligence (SI) platform](https://intelligence.weforum.org/) developed for the World Economic Forum. This tool helps users explore and understand a vast array of global topics — from "3D Printing" to "Nature & Biodiversity" to the "United Kingdom" — and how these topics are interconnected.
 
 The goal of this exercise is to reimagine a small piece of that experience by building a simplified version of the SI platform.
 
 ---
-# 🎯 The Challenge
+## 🎯 The Challenge
 
-Build a mini frontend app (in **React Native** or **React**) that supports the following functionality:
+Build a mini frontend app (in **React Native** or **React**) that supports the following functionality:
 
 1. List Topics
 	- Display a paginated list of topics.
-	- Support infinite scrolling or a “Load more” interaction to handle pagination.
- 2. Search Topics
+	- Support infinite scrolling or a "Load more" interaction to handle pagination.
+2. Search Topics
 	- Allow users to search for topics by name.
 	- Display search results dynamically (no need to paginate search results unless you want to)
 3. Show topic detail
@@ -80,40 +80,40 @@ curl 'https://intelligence-api-prod.ent.sdy.ai/v1/map/a1G0X0000062jZ3UAI' \
 ```
 
 ___
-## 🧪 What We’d Love to See
+## 🧪 What We'd Love to See
 
-While not required, we’d appreciate any of the following:
+While not required, we'd appreciate any of the following:
 - Test coverage as you see fit
 - Basic documentation as you see fit (README with setup notes and decisions)
 - Clean component architecture and separation of concerns
 
-If there’s anything you’d _like_ to do but don’t have time to implement, feel free to mention it in your documentation or README.
+If there's anything you'd _like_ to do but don't have time to implement, feel free to mention it in your documentation or README.
 
 ---
-### ❌ What You Don’t Need to Worry About
+### ❌ What You Don't Need to Worry About
 
 - Pixel-perfect UI or recreating the Strategic Intelligence design exactly.
-- Making it “production-ready” — focus on core functionality and clean structure.
+- Making it "production-ready" — focus on core functionality and clean structure.
 
 ---
 ### 📦 Submission Guidelines
 
-When you're ready, please package your code into a `.zip` file and email it to:
+When you're ready, please package your code into a `.zip` file and email it to:
 jim@serendipity.ai
 
 Please include:
 - Your completed project
-- A short `README.md` with any notes you want to share (setup instructions, architecture decisions, tradeoffs, or things you'd do with more time)
+- A short `README.md` with any notes you want to share (setup instructions, architecture decisions, tradeoffs, or things you'd do with more time)
 
 ---
 
 ### 🖼️ Reference (for inspiration)
 
-These screenshots show the current SI mobile implementation. You don’t need to match the design — a simplified or original approach is perfectly fine!
+These screenshots show the current SI mobile implementation. You don't need to match the design — a simplified or original approach is perfectly fine!
 
-![[all_topics.png.png]]
-![[search.png.png]]
-![[topic_detail.png.png]]
+![All Topics](all_topics.png)
+![Search](search.png)
+![Topic Detail](topic_detail.png)
 
 ---
 
@@ -122,4 +122,4 @@ These screenshots show the current SI mobile implementation. You don’t need to
 If anything is unclear, or you'd like to clarify something before starting, feel free to reach out to 
 george@serendipity.ai
 
-We’re looking forward to seeing how you approach the problem!
+We're looking forward to seeing how you approach the problem!
