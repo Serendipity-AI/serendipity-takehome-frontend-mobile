@@ -1,8 +1,8 @@
-# Serendipity AI Frontend Case Study
+# 👋 Welcome
 
-Congratulations on passing the first stage of our interview process — and welcome to the frontend case study!
+Congratulations on passing the first stage of our interview process and welcome to the frontend case study!
 
-At Serendipity AI, a significant part of our work involves supporting the [Strategic Intelligence (SI) platform](https://intelligence.weforum.org/) developed for the World Economic Forum. This tool helps users explore and understand a vast array of global topics — from "3D Printing" to "Nature & Biodiversity" to the "United Kingdom" — and how these topics are interconnected.
+At Serendipity AI, a significant part of our work involves supporting the [Strategic Intelligence (SI) platform](https://intelligence.weforum.org/) developed for the World Economic Forum. This tool helps users explore and understand a vast array of global topics from "3D Printing" to "Nature & Biodiversity" to the "United Kingdom" and how these topics are interconnected.
 
 The goal of this exercise is to reimagine a small piece of that experience by building a simplified version of the SI platform.
 
@@ -63,8 +63,6 @@ NOTE: This request returns a large response. The fields that you need to access 
 }
 ```
 
-NOTE: you can limit the amount of returned topics using the limit query param
-
 ### Authentication
 
 All API requests must include the following header:
@@ -93,7 +91,7 @@ If there's anything you'd _like_ to do but don't have time to implement, feel fr
 ### ❌ What You Don't Need to Worry About
 
 - Pixel-perfect UI or recreating the Strategic Intelligence design exactly.
-- Making it "production-ready" — focus on core functionality and clean structure.
+- Making it "production-ready" - focus on core functionality and clean structure.
 
 ---
 ### 📦 Submission Guidelines
@@ -109,11 +107,13 @@ Please include:
 
 ### 🖼️ Reference (for inspiration)
 
-These screenshots show the current SI mobile implementation. You don't need to match the design — a simplified or original approach is perfectly fine!
+These screenshots show the current SI mobile implementation. You don't need to match the design - a simplified or original approach is perfectly fine!
 
-![All Topics](all_topics.png)
-![Search](search.png)
-![Topic Detail](topic_detail.png)
+<div style="display: flex; gap: 20px;">
+  <img src="all_topics.png" alt="All Topics" width="200"/>
+  <img src="search.png" alt="Search" width="200"/>
+  <img src="topic_detail.png" alt="Topic Detail" width="200"/>
+</div>
 
 ---
 
