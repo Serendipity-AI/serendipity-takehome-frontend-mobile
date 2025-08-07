@@ -13,21 +13,21 @@ export default function HomeScreen() {
   const renderContent = () => {
     if (error)
       return (
-        <View className="flex-1 items-center justify-center p-5">
+        <View className="flex-1 items-center justify-center p-3">
           <Text className="text-center text-base text-red-500">Something went wrong. Please try again later.</Text>
         </View>
       );
 
     if (isPending)
       return (
-        <View className="flex-1 items-center justify-center p-5">
+        <View className="flex-1 items-center justify-center p-3">
           <ActivityIndicator size="large" className="text-neutral-900 dark:text-neutral-100" />
         </View>
       );
 
     if (flatListData.length === 0)
       return (
-        <View className="flex-1 items-center justify-center p-5">
+        <View className="flex-1 items-center justify-center p-3">
           <Text className="text-center text-base text-black dark:text-white">No topics found</Text>
         </View>
       );

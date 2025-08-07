@@ -16,7 +16,7 @@ export const TopicCard = forwardRef<ComponentRef<typeof TouchableOpacity>, Topic
         ref={ref}
         activeOpacity={0.8}
         onPress={onPress}
-        className="rounded-2xl border border-neutral-200/20 bg-white p-2 shadow-2xl dark:border-neutral-700/30 dark:bg-neutral-900"
+        className="overflow-hidden rounded-2xl border border-neutral-200/20 bg-white p-2 shadow-2xl dark:border-neutral-700/30 dark:bg-neutral-900"
       >
         <View className="flex-row items-center gap-2">
           {imageUrl && (
@@ -38,13 +38,12 @@ export const TopicCard = forwardRef<ComponentRef<typeof TouchableOpacity>, Topic
               </View>
             )}
           </View>
-
-          {topic.is_new && (
-            <View className="overflow-hidden rounded-full bg-blue-500 px-2 py-1.5 shadow-lg">
-              <Text className="text-xs font-bold tracking-wide text-white">NEW</Text>
-            </View>
-          )}
         </View>
+        {topic.is_new && (
+          <View className="absolute right-0 top-0 overflow-hidden rounded-bl-xl bg-blue-500 px-2 py-1.5 shadow-lg dark:bg-blue-500">
+            <Text className="text-xs font-bold tracking-wide text-white">NEW</Text>
+          </View>
+        )}
       </TouchableOpacity>
     );
   },
