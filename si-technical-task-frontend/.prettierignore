@@ -1,6 +1,0 @@
-node_modules
-.expo
-dist
-build
-bun.lock
-expo-env.d.ts 
