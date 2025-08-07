@@ -1,3 +1,4 @@
+import { Dimension } from "@/types/dimensionTypes";
 import { ImageFormat } from "@/types/imageTypes";
 
 export type Provider = {
@@ -16,4 +17,8 @@ export type TopicMeta = {
   provider?: Provider;
   image_url?: string;
   images?: ImageFormat;
+};
+
+export type Topic = TopicMeta & {
+  dimensions?: Dimension[];
 };
