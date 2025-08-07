@@ -3,6 +3,7 @@ import { TopicCard } from "@/components/TopicCard";
 import { ActivityIndicator, FlatList, Text, View } from "react-native";
 import { BlurView } from "expo-blur";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Link } from "expo-router";
 
 export default function HomeScreen() {
   const { top, bottom } = useSafeAreaInsets();
@@ -35,7 +36,11 @@ export default function HomeScreen() {
     return (
       <FlatList
         data={flatListData}
-        renderItem={({ item }) => <TopicCard topic={item} />}
+        renderItem={({ item }) => (
+          <Link href={{ pathname: "/topic/[topicId]", params: { topicId: item.id } }} asChild>
+            <TopicCard topic={item} />
+          </Link>
+        )}
         keyExtractor={(item) => item.id}
         onEndReached={() => {
           if (hasNextPage) fetchNextPage();
