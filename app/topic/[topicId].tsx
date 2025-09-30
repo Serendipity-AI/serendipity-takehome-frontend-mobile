@@ -67,7 +67,7 @@ export default function TopicScreen() {
         style={{ top }}
         onPress={router.back}
       >
-        <AntDesign name="arrowleft" size={20} className="text-black dark:text-white" />
+        <AntDesign name="arrow-left" size={20} className="text-black dark:text-white" />
         <Text className="text-xl text-black dark:text-white">Back</Text>
       </Pressable>
       {renderContent()}
